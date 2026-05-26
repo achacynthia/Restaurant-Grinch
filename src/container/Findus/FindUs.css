@@ -1,0 +1,147 @@
+.app__findus {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(280px, 0.95fr) minmax(320px, 1fr);
+  align-items: center;
+  gap: 3.5rem;
+  min-height: clamp(36rem, 72vh, 48rem);
+  background:
+    radial-gradient(circle at 18% 22%, rgba(220, 202, 135, 0.1), transparent 28%),
+    linear-gradient(145deg, rgba(12, 12, 12, 0.96) 0%, rgba(17, 15, 12, 0.97) 100%);
+}
+
+.app__findus .app__wrapper_info {
+  max-width: 36rem;
+  z-index: 1;
+}
+
+.app__findus .headtext__cormorant {
+  margin-top: 0.6rem;
+  line-height: 0.95;
+  font-size: clamp(2.8rem, 4.6vw, 5rem);
+}
+
+.app__findus .app__wrapper-content {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.app__findus-address {
+  color: var(--color-white);
+  max-width: 30rem;
+  text-transform: none;
+  line-height: 1.7;
+}
+
+.app__findus-hours-title {
+  color: var(--color-golden);
+  margin-top: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.app__findus .app__wrapper-content .p__opensans {
+  text-transform: none;
+  line-height: 1.7;
+}
+
+.app__findus-button {
+  margin-top: 2rem;
+  box-shadow: 0 14px 36px rgba(220, 202, 135, 0.2);
+}
+
+.app__findus .app__wrapper_img {
+  margin-left: 0;
+  position: relative;
+  justify-content: flex-end;
+}
+
+.app__findus .app__wrapper_img::before,
+.app__findus .app__wrapper_img::after {
+  content: '';
+  position: absolute;
+  border: 16px solid var(--color-golden);
+  width: 74%;
+  height: 72%;
+  pointer-events: none;
+}
+
+.app__findus .app__wrapper_img::before {
+  left: -1.6rem;
+  bottom: -1.1rem;
+  border-right: none;
+  border-top: none;
+}
+
+.app__findus .app__wrapper_img::after {
+  right: -1.4rem;
+  top: -1.4rem;
+  border-left: none;
+  border-bottom: none;
+}
+
+.app__findus .app__wrapper_img img {
+  width: min(100%, 540px);
+  max-height: 34rem;
+  object-fit: cover;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.35);
+}
+
+@media screen and (max-width: 1150px) {
+  .app__findus {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    min-height: auto;
+  }
+
+  .app__findus .app__wrapper_img {
+    justify-content: center;
+  }
+
+  .app__findus .app__wrapper_img img {
+    width: min(100%, 620px);
+    max-height: 30rem;
+  }
+
+  .app__findus .app__wrapper_img::before,
+  .app__findus .app__wrapper_img::after {
+    width: 78%;
+    height: 74%;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .app__findus {
+    gap: 1.5rem;
+  }
+
+  .app__findus .headtext__cormorant {
+    font-size: clamp(2.3rem, 12vw, 3.6rem);
+  }
+
+  .app__findus .app__wrapper-content {
+    margin-top: 1.5rem;
+  }
+
+  .app__findus-button {
+    width: 100%;
+  }
+
+  .app__findus .app__wrapper_img::before,
+  .app__findus .app__wrapper_img::after {
+    border-width: 10px;
+    width: 84%;
+    height: 78%;
+  }
+
+  .app__findus .app__wrapper_img::before {
+    left: -0.4rem;
+    bottom: -0.6rem;
+  }
+
+  .app__findus .app__wrapper_img::after {
+    right: -0.4rem;
+    top: -0.6rem;
+  }
+}

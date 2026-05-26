@@ -1,0 +1,47 @@
+.app__footer {
+	position: relative;
+	overflow: hidden;
+	min-height: 28rem;
+}
+
+.app__footerOverlay {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	pointer-events: none;
+}
+
+.app__footerOverlay_black {
+	position: absolute;
+	inset: 0;
+	background:
+		radial-gradient(circle at 18% 18%, rgba(220, 202, 135, 0.1), transparent 32%),
+		radial-gradient(circle at 82% 72%, rgba(220, 202, 135, 0.08), transparent 26%),
+		linear-gradient(180deg, rgba(10, 10, 10, 0.96) 0%, rgba(14, 12, 10, 0.98) 100%);
+}
+
+.app__footerOverlay_img {
+	position: absolute;
+	inset: 0;
+	background: url('../../assets/overlaybg.png');
+	background-size: cover;
+	background-position: center;
+	opacity: 0.18;
+	mix-blend-mode: screen;
+}
+
+@media screen and (max-width: 850px) {
+	.app__footer {
+		min-height: 22rem;
+	}
+
+	.app__footerOverlay_img {
+		opacity: 0.12;
+	}
+}
+
+@media screen and (max-width: 650px) {
+	.app__footer {
+		min-height: 18rem;
+	}
+}
